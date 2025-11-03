@@ -2,3 +2,4 @@ main
 Teste
 teste2
 teste3
+nova-funcionalidade
